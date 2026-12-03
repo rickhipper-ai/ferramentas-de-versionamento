@@ -1,4 +1,4 @@
 CARDAPIO DA LANCHONETE
 Lanche: X-Salada
-Bebida: Suco de laranja
+Bebida: Suco de uva
 Sobremesa: Pave
