@@ -1,4 +1,4 @@
 CARDAPIO DA LANCHONETE
-Lanche: X-Burger
+Lanche: X-Salada
 Bebida: Suco de laranja
 Sobremesa: Pudim
