@@ -2,3 +2,4 @@ CARDAPIO DA LANCHONETE
 Lanche: X-Salada
 Bebida: Suco de uva
 Sobremesa: Pave
+Horario: 10h-22h
